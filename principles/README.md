@@ -10,6 +10,8 @@ source, and which skill carries it. The skills say *what to do*; these say
 From six talks given in 2025–26 by Lauren Tan, Jason Liu, Dex Horthy, Matt Pocock (two talks) and Lydia Hallie.
 See [sources](ai-coding/sources.md) for each speaker's standing and bias.
 
+**Short version:** [AI coding best practices](ai-coding/best-practices.md), all ten on one page, ranked by importance.
+
 | # | Principle | Carried by |
 |---|---|---|
 | 1 | [Context is scarce](ai-coding/context-is-scarce.md): keep each session small, and restart from a short handoff instead of correcting again. | at-context-budget |
