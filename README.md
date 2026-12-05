@@ -32,6 +32,7 @@ Confirm with `/plugin list`; both `superpowers` and `ai-toolkit` must appear.
 /at-music-suno   # re-lyric a reference song with Suno: profile, generate, rate, cover
 /at-yt-transcript # YouTube links -> transcript, summary, speaker authority, filed by topic
 /at-blender-head  # realistic head in Blender: sculpt from a sphere or FaceBuilder from photos
+/at-unity-graphics # realistic Unity scenes: modeling, PBR, baked/mixed light, probes, terrain, post
 /at-port-parity   # port a codebase with a team of agents, held to the source's tests and a behaviour oracle
 /at-honest-talk  # generic: independent, calibrated judgment on your ideas and decisions
 /at-anti-defensive-bias  # generic: on correction, evidence over continuity; no rationalizing
@@ -74,6 +75,7 @@ want one phase in isolation.
 - **at-honest-talk** (v1.0.0) — Generic, not coding-specific: understands the user but keeps independent, calibrated judgment, separating what they want to hear from what the evidence supports
 - **at-yt-transcript** (v1.0.0) — Turns YouTube links into a transcript, summary and metadata filed by topic, rates each speaker's authority (builder, practitioner, educator, unclear) and bias, and skips videos already saved
 - **at-blender-head** (v1.0.0) — A realistic human head in Blender: sculpt from a sphere (big shapes first at low resolution, landmarks, Mask + Move fixes, proportion checks, ears, neck) or build a likeness from photos with KeenTools FaceBuilder (two-round pin alignment, texture)
+- **at-unity-graphics** (v1.0.0) — Realistic graphics in Unity: principles (light first, precompute what doesn't move, fake detail in textures), realism mechanisms with their cost, and a workflow from project setup and modeling for real-time through materials, lighting, probes, terrain and post-processing, with fixes
 - **at-game-design** (v1.4.0) — The loop for games and other feel-driven work, where the test is whether it plays right: Clarify → Spec → Build → Play → Learn, gated on measuring the running thing, with a self-review that proposes its own revisions
 
 ### Dependency

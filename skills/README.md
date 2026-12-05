@@ -73,6 +73,11 @@ Reusable Claude Code skills and workflows.
   - FaceBuilder: photo set, rough then fine pin rounds, residuals, texture
   - Built from two transcripts (CG Boost, KeenTools); game-ready steps out of scope
 
+- **[at-unity-graphics](at-unity-graphics/SKILL.md)** (v1.0.0)
+  - Seven principles (realism is mostly light; precompute what doesn't move; imitate a camera) and a table of realism mechanisms with their cost
+  - Setup, modeling for real-time (LODs, high-to-low bake, lightmap UVs), PBR materials, trim sheets, channel packing, lighting modes, probes, SSR, volumetrics, decals, terrain and vegetation, post
+  - Built from five transcripts across URP, HDRP and built-in; fixes table for flat, leaky, dark or slow scenes
+
 - **[at-port-parity](at-port-parity/SKILL.md)** (v1.0.0)
   - Ports a codebase to another engine or language with the same behaviour, split across a team of agents
   - Opus `team-lead` slices and merges; Sonnet `full-stack-developer`s port in parallel worktrees;
