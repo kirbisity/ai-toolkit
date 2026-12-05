@@ -73,6 +73,13 @@ Reusable Claude Code skills and workflows.
   - FaceBuilder: photo set, rough then fine pin rounds, residuals, texture
   - Built from two transcripts (CG Boost, KeenTools); game-ready steps out of scope
 
+- **[at-port-parity](at-port-parity/SKILL.md)** (v1.0.0)
+  - Ports a codebase to another engine or language with the same behaviour, split across a team of agents
+  - Opus `team-lead` slices and merges; Sonnet `full-stack-developer`s port in parallel worktrees;
+    Haiku `junior-engineer`s run the checks; Fable `visionary-strategist` guards the project's principles
+  - Parity ladder: unit tests ported unchanged → behaviour oracle within statistical tolerance → look and feel, judged by the user
+  - The source's tests and oracle are the spec: no edited assertions, tuned constants or skipped cases
+
 - **[at-game-design](at-game-design/SKILL.md)** (v1.4.0)
   - Iterative loop for games and other feel-driven work, where "does it feel
     right?" is the real test
