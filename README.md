@@ -32,6 +32,7 @@ Confirm with `/plugin list`; both `superpowers` and `ai-toolkit` must appear.
 /at-music-suno   # re-lyric a reference song with Suno: profile, generate, rate, cover
 /at-yt-transcript # YouTube links -> transcript, summary, speaker authority, filed by topic
 /at-blender-head  # realistic head in Blender: sculpt from a sphere or FaceBuilder from photos
+/at-port-parity   # port a codebase with a team of agents, held to the source's tests and a behaviour oracle
 /at-honest-talk  # generic: independent, calibrated judgment on your ideas and decisions
 /at-anti-defensive-bias  # generic: on correction, evidence over continuity; no rationalizing
 /at-philosophical-thought  # generic: take any subject (story, film, project, decision) past its surface
@@ -56,7 +57,8 @@ want one phase in isolation.
 
 ## What's Included
 
-### Skills (15)
+### Skills (16)
+- **at-port-parity** (v1.0.0) — Ports a codebase to another engine or language with a team: an Opus team lead slices and merges, Sonnet developers port in parallel worktrees, Haiku juniors run the checks, a Fable strategist guards the project's principles; parity measured at unit, behaviour (oracle) and experience level
 - **at-code** (v1.3.0) — Universal coding principles for all languages; repeated corrections become checks, deep modules
 - **at-build** (v3.1.0) — One-off loop for tasks that leave no decision to remember
 - **at-sdlc** (v1.2.0) — The SDLC entry point: intent-driven spec, research first in existing code, vertical AFK/HITL slices, routed phases (superpowers by default), fresh-agent review scaled to risk, docs close-out
@@ -84,8 +86,16 @@ want one phase in isolation.
   - **At session start:** flags uncommitted or unpushed KB work.
   - Inert for every other path. Tests: `python3 -m unittest discover -s hooks/tests`.
 
-### Agents
-- `agents/` — placeholder for plugin subagents, added as needed
+### Agents (4)
+The port team used by at-port-parity. Each pins its model, so a swarm spends
+cheap tokens on volume and expensive ones on judgment.
+
+| Agent | Model | Role |
+|---|---|---|
+| `team-lead` | Opus | Slices the work, dispatches, judges evidence, merges; writes no production code. Run as the main agent: `claude --agent ai-toolkit:team-lead` |
+| `full-stack-developer` | Sonnet | Ports one slice, tests first, in its own worktree; may not touch tests or tolerances |
+| `junior-engineer` | Haiku | Runs suites and parity checks, reports exact numbers; edits nothing but its reports |
+| `visionary-strategist` | Fable | Read-only, any domain: outcomes must come from mechanisms, so a wrong result is read as a gap in the mechanism, never patched; judges plans, results and shortcuts against that and the project's own principles |
 
 ### Private Knowledge (separate repo)
 Knowledge and working memory live in the private **ai-toolkit-kb** repo, not here.
@@ -127,7 +137,7 @@ ai-toolkit/  (this repo, public)
 │                          at-honest-talk, at-anti-defensive-bias, at-philosophical-thought, at-prioritize (generic)
 ├── principles/            why the skills work as they do: one article per principle
 ├── hooks/                 KB guard + post-write (inert outside the KB)
-├── agents/                placeholder
+├── agents/                the port team: team-lead, full-stack-developer, junior-engineer, visionary-strategist
 ├── docs/                  decision-log, superpowers reference
 ├── README.md
 └── LICENSE

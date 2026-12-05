@@ -558,6 +558,46 @@ splitting it across machines.
 
 ---
 
+## ADR-011: A Model-Tiered Agent Team for Ports, Held to Behaviour Parity
+
+**Date:** 2026-12-05
+**Status:** ACCEPTED
+**Author:** Team
+
+### Context
+Porting a large codebase (the first case: a ~240k-line JavaScript game to
+Unity, for iOS and Steam) is mostly translation with an existing spec: the
+source and its tests. Run by one strong model it is slow and spends judgment
+tokens on volume. Run by many cheap agents unchecked, it drifts and reports
+passes it didn't earn. Float maths also differs across engines, so a port can't
+be checked hash for hash.
+
+### Decision
+- Ship four plugin agents with pinned models: an Opus `team-lead` that slices,
+  dispatches and merges but writes no production code; Sonnet
+  `full-stack-developer`s that port one slice each in their own worktree;
+  Haiku `junior-engineer`s that only run checks and report; a read-only Fable
+  `visionary-strategist`, domain-neutral, that holds the owner's rule that
+  outcomes come from mechanisms (a wrong result points to a gap in the
+  mechanism and is never patched directly) alongside the project's own
+  stated principles.
+- Add `at-port-parity`, which runs the team against a three-level parity
+  ladder: ported unit tests unchanged, a behaviour oracle compared by
+  distribution within statistical tolerance, and look and feel judged by the
+  user.
+- Merges depend on a junior's run of the checks, never on a developer's report.
+
+### Consequences
+- The team lead runs as the main agent (`claude --agent ai-toolkit:team-lead`)
+  so HITL calls reach the user; the other three lack the `Agent` tool and can't
+  start agents of their own. Developers run in worktrees, which branch from the
+  default branch, so finished slices merge there before their dependents start.
+- A source without tests or an oracle must get them before the port starts.
+- Changing a test, tolerance or baseline, and any deliberate deviation, is a
+  user decision recorded in the target's ledger.
+
+---
+
 ## Summary Table
 
 | ADR | Title | Decision | Status |
@@ -572,6 +612,7 @@ splitting it across machines.
 | 008 | KB Protection + Index | SCHEMA + kb.py, plugin hooks, pre-commit, CI; at-search/sdlc/sleep | ✅ Accepted |
 | 009 | at-sdlc Entry Point + Routing | Single SDLC, routed phases, fresh-agent review; at-build slimmed | ✅ Accepted |
 | 010 | Spec Home + KB Sync | Redirect superpowers specs to KB; pull/push; session status | ✅ Accepted |
+| 011 | Port Team + Parity Ladder | Opus lead, Sonnet devs, Haiku juniors, Fable strategist; unit, oracle, experience parity | ✅ Accepted |
 
 ---
 
