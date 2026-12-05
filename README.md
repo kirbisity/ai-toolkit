@@ -95,7 +95,7 @@ cheap tokens on volume and expensive ones on judgment.
 | `team-lead` | Opus | Slices the work, dispatches, judges evidence, merges; writes no production code. Run as the main agent: `claude --agent ai-toolkit:team-lead` |
 | `full-stack-developer` | Sonnet | Ports one slice, tests first, in its own worktree; may not touch tests or tolerances |
 | `junior-engineer` | Haiku | Runs suites and parity checks, reports exact numbers; edits nothing but its reports |
-| `visionary-strategist` | Fable | Read-only: holds the project's own principles and judges plans, milestones and deviations against them |
+| `visionary-strategist` | Fable | Read-only, any domain: outcomes must come from mechanisms, so a wrong result is read as a gap in the mechanism, never patched; judges plans, results and shortcuts against that and the project's own principles |
 
 ### Private Knowledge (separate repo)
 Knowledge and working memory live in the private **ai-toolkit-kb** repo, not here.

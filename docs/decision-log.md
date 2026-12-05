@@ -577,7 +577,10 @@ be checked hash for hash.
   dispatches and merges but writes no production code; Sonnet
   `full-stack-developer`s that port one slice each in their own worktree;
   Haiku `junior-engineer`s that only run checks and report; a read-only Fable
-  `visionary-strategist` that holds the project's own stated principles.
+  `visionary-strategist`, domain-neutral, that holds the owner's rule that
+  outcomes come from mechanisms (a wrong result points to a gap in the
+  mechanism and is never patched directly) alongside the project's own
+  stated principles.
 - Add `at-port-parity`, which runs the team against a three-level parity
   ladder: ported unit tests unchanged, a behaviour oracle compared by
   distribution within statistical tolerance, and look and feel judged by the

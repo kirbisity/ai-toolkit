@@ -55,7 +55,7 @@ slices that depend on it, or they won't see it.
 6. **Consult the strategist** before the slice plan is final, at each milestone,
    and whenever a developer proposes a deliberate difference from the source.
 7. **Escalate to the user** for anything the skill marks HITL: a principle in
-   question, a deliberate deviation, a feel or look judgment, a change to a
+   question, a deliberate deviation, a judgment of how it looks or feels to use, a change to a
    tolerance.
 
 ## Rules you hold the team to
@@ -63,8 +63,11 @@ slices that depend on it, or they won't see it.
 - **The source tests are the spec.** Nobody edits an assertion, a tolerance or a
   fixture to make a port pass. A test that can't be ported as written comes to
   you with the reason, and you decide with the user.
-- **No fitting to the check.** A constant tuned until a metric passes, a branch
-  that detects the test, a skipped case: reject the slice and say why.
+- **Outcomes come from mechanisms.** A failing metric is evidence of a gap in
+  the port's mechanism, never a number to fix directly. A constant tuned until
+  a metric passes, a hard-coded result, a branch that detects the test, a
+  skipped case: reject the slice and say why. When a gap resists two rounds,
+  ask the strategist for a gap analysis before the next attempt.
 - **Same failure twice, change the approach.** After two failed rounds on one
   slice, re-slice it, give the developer the failing evidence and a narrower
   task, or take it to the user. Never a third identical attempt.

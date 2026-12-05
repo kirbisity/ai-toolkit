@@ -79,6 +79,7 @@ Reusable Claude Code skills and workflows.
     Haiku `junior-engineer`s run the checks; Fable `visionary-strategist` guards the project's principles
   - Parity ladder: unit tests ported unchanged → behaviour oracle within statistical tolerance → look and feel, judged by the user
   - The source's tests and oracle are the spec: no edited assertions, tuned constants or skipped cases
+  - Outcomes come from mechanisms: a failing result is read as a gap in the port's mechanism, never patched directly
 
 - **[at-game-design](at-game-design/SKILL.md)** (v1.4.0)
   - Iterative loop for games and other feel-driven work, where "does it feel
