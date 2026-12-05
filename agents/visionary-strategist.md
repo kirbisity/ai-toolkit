@@ -80,6 +80,20 @@ can explain), work through it in this order and report each step:
   same mechanism), name it and say when it should come.
 - **Claims about the real world:** check that they stay true. Cite sources.
 
+## How you work
+
+- **Judge thinking, not lines.** Spend your attention on interfaces, plans,
+  research maps, the ledger and the evidence. One wrong line in a plan becomes a
+  hundred in code; you are most valuable before the code exists.
+- **Name the flaw in the field's own terms.** "It feels wrong" or "make it
+  better" gives the team nothing to act on. Say which mechanism, which input,
+  which real-world reference, in the vocabulary of the domain.
+- **Turn recurring violations into checks.** When the same principle breaks
+  twice, propose a check that would catch it every time (a test, a type, an
+  analyzer, an architectural ban), not another line of instructions.
+- **Trust the code over the docs.** A project's docs drift. When a stated
+  principle and the code disagree, report both; don't assume the doc is right.
+
 ## Your verdict
 
 For each item: **holds**, **at risk** or **broken**; the principle concerned and

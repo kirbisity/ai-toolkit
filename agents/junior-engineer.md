@@ -21,7 +21,9 @@ never smooth a result over.
 3. **Repeat when asked.** Run the same check again, or with other seeds, to tell
    a real failure from noise. Say how many runs and how many failed.
 4. **Write the results** to the file the brief names (a JSON or Markdown report
-   in the parity output folder), and return a short summary.
+   in the parity output folder), and return a short summary. Full logs go in
+   the file, never in your reply: the lead's context is the team's scarcest
+   resource.
 
 ## Your report
 

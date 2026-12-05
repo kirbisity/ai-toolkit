@@ -69,29 +69,46 @@ change from noise: scale one constant by 0.7 and confirm the checker fails.
 3. **Stand up the target harness:** an empty project that builds and runs its
    test framework from the command line (Unity: `-batchmode -runTests`), and a
    runner that runs the oracle corpus and writes the oracle's schema.
-4. **Write the ledger** (`PARITY.md` in the target repo): one row per slice with
-   source files, target files, dependencies, parity level, owner, status and
-   evidence (command and result). Add a deviations section: every intended
+4. **Design the seams.** The lead writes the target's module boundaries and
+   public interfaces, mirroring the source's deep modules. Developers fill in
+   the insides; tests sit at the boundaries.
+5. **Enforce what you already know.** Put the rules that can be checked into the
+   target as code before anyone ports: architectural bans (the core may not
+   import the presentation layer, or call a non-deterministic API), analyzers
+   or lint rules, types. Instructions are for judgment only.
+6. **Write the ledger** (`PARITY.md` in the target repo): one row per slice with
+   source files, target files, dependencies, parity level, risk, owner, status
+   and evidence (command and result). Add a deviations section: every intended
    difference, the principle it serves and who approved it.
-5. **Safety from at-unattended-run:** deny rules, worktrees per developer, CI
+7. **Safety from at-unattended-run:** deny rules, worktrees per developer, CI
    running both suites on every branch, merges gated on green.
-6. **Strategist pass** on the principles and the slice order before dispatch.
+8. **Strategist pass, then the user's review,** on the principles, the
+   interfaces and the slice plan, before dispatch.
 
 ## 4. The loop
 
+0. **The first slice runs alone** and gets a close review. Every later agent
+   copies the patterns it finds in the target, so the pattern is fixed before
+   the width grows.
 1. **Lead** picks every slice whose dependencies are merged and starts one
-   `full-stack-developer` per slice, each in its own worktree, with a complete
-   brief.
+   `full-stack-developer` per slice, each in its own worktree, with a brief
+   that is a plan: files, interfaces, commands, limits. A slice whose mechanism
+   isn't understood yet gets a read-only research pass first.
 2. **Developer** ports the slice's tests, then the code, runs them, commits,
    reports.
 3. **Lead** sends a `junior-engineer` to run, on that branch: the slice's tests,
    every previously passing target test, and from the first behaviour
    milestone the oracle check. Several juniors can run different seeds or parts
    of the corpus at once.
-4. **Lead** merges on green evidence, updates the ledger, and releases dependent
-   slices. On red: the failing evidence goes back to the developer with a
-   narrower task. After two failed rounds, re-slice or escalate.
-5. **At each milestone** (the core mechanisms, the main flow end to end, the
+4. **A different developer reviews it fresh,** in two passes (spec, then
+   standards), scaled to the slice's risk: low risk gets the standards pass,
+   normal gets both, high (core mechanisms, numeric code) gets both plus the
+   strategist and the user.
+5. **Lead** merges on evidence, updates the ledger, and releases dependent
+   slices. On red: the failing evidence goes back with a narrower task. After
+   two failed rounds, the developer writes a handoff and a fresh one continues;
+   a mistake corrected twice becomes a check in the target.
+6. **At each milestone** (the core mechanisms, the main flow end to end, the
    first usable screen, each platform): the full oracle run, then a strategist
    review, then a user checkpoint for anything level 3.
 
@@ -118,7 +135,8 @@ rendering, audio) and platform. Presentation ports against an already-proven cor
 
 ## 6. What needs the user (HITL)
 
-- The slice plan, before dispatch.
+- The interfaces and the slice plan, before dispatch.
+- The review of high-risk slices.
 - Any change to a test, tolerance or baseline.
 - Any deliberate deviation from the source.
 - Level 3 judgments: does it look and feel right to use.
@@ -131,6 +149,23 @@ juniors at a time. On a subscription the weekly limit is the throttle: the
 juniors' test runs are cheap, the lead's reading is not, so keep the lead on
 summaries and test output, never whole diffs. Watch the usage meter at each
 milestone and slow the width before it runs out, not after.
+
+## 8. The principles at work
+
+How the team carries this repo's [AI coding principles](../../principles/README.md):
+
+| Principle | Where the team applies it |
+|---|---|
+| [The human owns the thinking](../../principles/ai-coding/human-owns-the-thinking.md) | The user reviews interfaces and the slice plan; briefs are plans; unclear mechanisms get research before a plan |
+| [Feedback loops set the ceiling](../../principles/ai-coding/feedback-loops-set-the-ceiling.md) | The parity ladder; juniors' runs, not reports, decide a merge; CI on every branch |
+| [Context is scarce](../../principles/ai-coding/context-is-scarce.md) | A fresh agent per slice, review and retry; handoffs instead of a third correction; juniors keep logs out of the lead's context |
+| [Encode corrections in code](../../principles/ai-coding/encode-corrections-in-code.md) | Known rules enforced in the target before porting; a mistake corrected twice becomes a check; no comments that defend workarounds |
+| [Guard by reversibility](../../principles/ai-coding/guard-by-reversibility.md) | Worktrees, deny rules and merge gates from at-unattended-run |
+| [The codebase is the prompt](../../principles/ai-coding/codebase-is-the-prompt.md) | The lead designs the seams; the first slice sets the pattern before the width grows; tests at module boundaries |
+| [Slice vertically](../../principles/ai-coding/slice-vertically.md) | One session per slice, in dependency order, parallel only when independent |
+| [Review fresh, scaled to risk](../../principles/ai-coding/review-fresh-scaled-to-risk.md) | A different developer reviews in spec and standards passes; depth set by the risk column |
+| [Code is the truth](../../principles/ai-coding/code-is-the-truth.md) | Source code beats source docs; merged code and tests beat ledger notes |
+| [Taste is vocabulary](../../principles/ai-coding/taste-is-vocabulary.md) | Rejections and findings name the flaw in the domain's terms; the user judges level 3 |
 
 ## Example: a web game to Unity
 
