@@ -1,6 +1,6 @@
 ---
 description: Code is the truth — docs drift and mislead agents, so keep standing docs short and read the code over old specs once work ships
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, process]
 ---
 
@@ -20,6 +20,7 @@ tags: [principles, ai, process]
 - **Horthy:** for a feature, have subagents write a research doc that snapshots how the code really works now. "We are compressing truth."
 - **Pocock:** he closes and deletes PRDs and issues once they are done, because old ones mislead later agents. Migrations are the exception, since they are a running record.
 - **Hallie:** keep only what Claude can't see in the code in CLAUDE.md. Her `doctor prompt audit` command checks CLAUDE.md and skills against the current model and lists what is no longer needed.
+- **Cefalu (Factory):** a small daily loop checks what was built against the spec, updates stale specs and surfaces decisions to a human. Agents are good at noticing stale shared documents.
 
 ## How we apply it
 

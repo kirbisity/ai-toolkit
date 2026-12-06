@@ -1,6 +1,6 @@
 ---
 description: Guard by reversibility — let undoable mistakes through, and block irreversible ones with deny rules, a sandbox or a cloud session
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, deploy]
 ---
 
@@ -22,6 +22,8 @@ tags: [principles, ai, deploy]
 - **Hallie:** a cloud session is the strongest isolation. It runs on its own machine with a fresh copy of the repo and no local files, SSH keys or GitHub tokens. It keeps running when the laptop is closed. API keys go in as network secrets that the model can use but not see. Network access is limited by default.
 - **Hallie:** what leaves the machine still matters, such as commits and connector messages. Commit deny rules to the repo so they travel with the code, for example to block force pushes or secrets in commits.
 - **Hallie:** configure auto mode in plain language. Name trusted repos, buckets and domains, and what is always or never allowed.
+- **Avilla:** a prompt hidden in a PDF can tell an agent to send secrets out through an allowed domain. Keep keys out of the agent and inject them at egress. Build a kill switch in advance: interrupt every agent, revoke keys, and push a narrower policy to all of them.
+- **Friedman:** blast radius includes whether a change is a one-way door. Database migrations are the typical case.
 
 ## How we apply it
 
