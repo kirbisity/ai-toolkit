@@ -1,6 +1,6 @@
 ---
 description: Encode each correction in code — a lint rule, type, test or architectural ban — and keep prose instructions for judgement only
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, coding-style]
 ---
 
@@ -23,6 +23,9 @@ tags: [principles, ai, coding-style]
 - **Tan:** the renderer and main-process folders are separate. A lint rule bans imports between them, because agents kept importing main-thread code into the renderer and caused lag.
 - **Tan:** agents patched a clash between imperative and declarative code with timers, which caused lag, and wrote comments defending each timer. Her team now bans about 99% of comments. Lint error messages tell the agent to fix the root cause instead.
 - **Hallie:** trim CLAUDE.md to what Claude can't see in the code. Remove stack descriptions, "where to look" notes and emphatic words like "IMPORTANT". They cause extra tool calls and worse results.
+- **Cefalu (Factory):** he keeps a file of mistakes he sees repeatedly in review. An automation turns it into updates to the repo's skills, and recurring review comments become lint rules. Factory also bans `useEffect` by lint rule, the same ban Tan describes.
+- **Horthy (Factory talk):** linters are necessary but not sufficient. They don't guarantee a sound architecture.
+- **Runkle:** edits, rejections and silence are feedback. A background job distils them into memory so later runs need less correction. Hers first remembered every piece of feedback, most of which didn't generalise, so distil rather than hoard.
 
 ## How we apply it
 

@@ -1,6 +1,6 @@
 ---
 description: Feedback loops set the ceiling — give every task pass/fail checkpoints, enforce them with hooks and CI, and spend tokens on verification
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, testing]
 ---
 
@@ -25,6 +25,8 @@ tags: [principles, ai, testing]
 - **Tan:** TLA+ model checking of cross-device flows and Lean proofs for a virtualization library both found bugs. Property-based UI tests (Bombadil) did too. She calls these tools, not silver bullets.
 - **Tan:** a colleague now spends about 70% of her daily tokens on verification. Most of Tan's own tokens go there too.
 - **Pocock:** his demo ended with 284 tests, yet manual QA still found a missing table and migration.
+- **Cefalu (Factory):** measure everything. Each PR carries baseline metrics, and long runs hill-climb on one defined objective. Migrations run behind automated validation loops.
+- **Serrino:** loop speed matters too. About 1 s keeps a train of thought and about 10 s makes people switch tasks; the median agent turn she cites is 63 s. Fix the current bottleneck, then the next one.
 
 ## How we apply it
 

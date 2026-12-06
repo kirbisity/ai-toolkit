@@ -1,6 +1,6 @@
 ---
 description: Context is the scarce resource — keep each session in the smart zone, and restart with a short handoff rather than correct again
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, process]
 ---
 
@@ -24,6 +24,7 @@ tags: [principles, ai, process]
 - **Both:** subagents exist to protect context. A subagent explores in its own window and returns only a short answer, such as which file matters. Don't use them to play roles like "frontend agent".
 - **Pocock:** keep the always-loaded prompt tiny. He has seen 250K-token system prompts.
 - **Horthy:** match the process to the task. A button colour is a chat. A small feature needs a plan. A medium feature needs research and a plan. A hard problem needs all three.
+- **Cefalu (Factory):** a long multi-agent project shares one folder of plans, notes, handoffs and learnings as its source of truth. The orchestrator coordinates and should not do the work itself, which keeps its own context clean.
 
 ## How we apply it
 

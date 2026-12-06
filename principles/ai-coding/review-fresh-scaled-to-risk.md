@@ -1,6 +1,6 @@
 ---
 description: Review in a fresh context with separate spec and standards passes, and scale human review to the risk of the change
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, process]
 ---
 
@@ -24,6 +24,10 @@ tags: [principles, ai, process]
 - **Hallie:** an orchestrator session splits a request into tasks, launches a session for each and checks the results. It should be a model good at judging (Fable) and should not write code. Workers can use Opus.
 - **Pocock:** the review burden grows with agent output, and he has no clean answer. Small PRs conflict with parallel agent work.
 - **Horthy:** attaching the agent's thread to a PR (as Mitchell Hashimoto does) shows reviewers the steps and prompts.
+- **Friedman:** score merge risk on three separate axes: potential damage (the most important), blast radius (including one-way doors such as migrations) and behavioural complexity (size is not complexity). Treat "unknown" as high. Route low risk to auto-approval, medium to one human, high to a human who also reads the spec and plan. Don't let the agent that wrote the change score its own risk. He estimates about 30% of PRs can go green today.
+- **Cefalu (Factory):** human review is the bottleneck; one engineer sent him 37 PRs in a morning. Make PRs readable: group the walkthrough by product change, then architecture, then code, and attach a video for UI changes.
+- **Avilla:** reviewing every agent output no longer scales. Review sessions offline in bulk against the intended policy and look into the ones that went off the rails.
+- **Runkle:** once agents run in the background, human attention is the scarce resource. Batch drafts in a review inbox and interrupt only for what is urgent.
 
 ## How we apply it
 
