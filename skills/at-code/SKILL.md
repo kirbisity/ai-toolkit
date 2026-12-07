@@ -1,7 +1,7 @@
 ---
 name: at-code
 description: Universal coding conventions emphasizing clarity, minimal comments, reusability, and simple syntax
-version: 1.3.0
+version: 1.3.1
 author: Team
 status: published
 ---
@@ -68,7 +68,8 @@ time, make it impossible or loud instead:
 2. **Or check it:** a lint rule, a type, or a test. Write the error message to
    name the root cause and the right fix, because the agent reads it.
 3. **Clean up the existing cases,** so the next agent finds no example to copy.
-4. **Keep prose rules for judgement calls** that no check can decide.
+4. **Keep prose rules for judgement calls** that no check can decide. Record
+   a correction only if it generalises; one-off feedback becomes noise.
 
 Why: [Encode corrections in code](../../principles/ai-coding/encode-corrections-in-code.md).
 
@@ -247,7 +248,7 @@ When in doubt: **Ask if a colleague would understand this without explanation.**
 
 ---
 
-**Version:** 1.3.0  
+**Version:** 1.3.1  
 **Status:** Stable  
 **Applicable to:** All languages and frameworks  
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-06

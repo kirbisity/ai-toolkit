@@ -1,6 +1,6 @@
 ---
 description: The human owns the thinking — reach shared understanding, then review research and plans, because agents amplify thinking but cannot replace it
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, process]
 ---
 
@@ -23,6 +23,8 @@ tags: [principles, ai, process]
 - **Pocock:** the "grill" session. The agent interviews you one question at a time, walks every branch of the decision tree, and recommends an answer for each. It runs for 20 to 100 questions. The goal is shared understanding (Brooks's "design concept"), not a document.
 - **Pocock:** planning needs a human. Implementation can run unattended. He reads PRDs lightly, because the PRD only records alignment already reached; the real review is QA. He doesn't edit specs while ignoring the code, because "the code is the battleground".
 - **Pocock:** own your planning tools instead of relying on a framework you can't debug.
+- **Horthy (Factory talk):** on a team of about 50 engineers, up-front PRDs and plans matter more. His team comments on the plan before implementation starts. Teams should encode their own workflow in skills rather than adopt a tool's.
+- **Runkle:** an agent given a goal over-optimises it and ignores unstated rules. State the rules and context with the goal.
 
 ## How we apply it
 

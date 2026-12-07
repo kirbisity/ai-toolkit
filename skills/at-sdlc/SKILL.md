@@ -1,7 +1,7 @@
 ---
 name: at-sdlc
 description: The SDLC entry point — spec-driven development from a project's intent.md and the user's prompts, with specs and plans kept current in the AT memory root, phases run through superpowers (or a routed alternate), fresh-agent review, and docs updated at the end. Use for any feature or change worth remembering; one-off tasks go to at-build.
-version: 1.2.0
+version: 1.3.0
 author: Team
 status: published
 ---
@@ -164,10 +164,13 @@ parallel:
    - The standards it was given.
    - Test quality: would each test fail if the code were wrong?
 
-**Scale the user's review to the risk.** Docs and copy can ship on green
-checks and the agents' review. A product change gets one look from the user.
-Anything touching auth, money, user data, deletion, or another step that can't
-be undone gets the user's review of the diff itself.
+**Scale the user's review to the risk.** The code reviewer, not the
+implementer, rates risk on three axes: the damage if it fails, its reach
+(including one-way doors such as migrations), and how tricky the logic is,
+since size is not complexity. Unknown counts as high. Docs and copy can ship
+on green checks and the agents' review. A product change gets one look from
+the user. Anything high on an axis, or touching auth, money, user data or
+deletion, gets the user's review of the diff itself.
 Why: [Review fresh, scaled to risk](../../principles/ai-coding/review-fresh-scaled-to-risk.md).
 
 Then triage with the receive route. For each finding, either fix it, push back
@@ -188,7 +191,9 @@ Make the PR or merge decision and tear down the worktree. **Gates:**
 - rollback plan written down
 - post-deploy health check identified
 
-These are noted in the PR.
+These are noted in the PR, with the risk rating and a walkthrough grouped
+by product change, then design, then code, plus a screenshot or video for UI
+changes, so the user's attention goes where the risk is.
 
 ### 9 Close out
 
@@ -251,7 +256,7 @@ the licence (MIT, Apache-2.0 or BSD only) and what changed. List each fork in
 
 ---
 
-**Version:** 1.2.0
+**Version:** 1.3.0
 **Status:** Stable
 **Requires:** an AT memory root, [at-code](../at-code/SKILL.md); `superpowers` (default executor, with a manual fallback)
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-06

@@ -1,6 +1,6 @@
 ---
 description: Slice work vertically — tracer-bullet tasks that cross every layer, each sized to one session and tagged AFK or HITL
-updated: 2026-11-27
+updated: 2026-12-06
 tags: [principles, ai, process]
 ---
 
@@ -21,6 +21,8 @@ tags: [principles, ai, process]
 - **Pocock:** his loop script reads the issue files and the last five commits, then picks the next AFK task in priority order: critical bugs, infrastructure, tracer bullets, then polish. It uses TDD and stops on a completion marker. Run it by hand first to tune the prompt, then loop it in a sandbox.
 - **Pocock:** clear the context between tickets. Merge slices when the work is small. One real spec of his had 11 tickets, each sized for one session.
 - **Pocock:** QA findings become new tickets on the board.
+- **Horthy (Factory talk):** his orchestrator keeps only two PRs open at a time and merges them as they are approved; one feature became 22 merged PRs.
+- **Friedman:** small PRs still matter, because they are what you can revert and blame.
 
 ## How we apply it
 
