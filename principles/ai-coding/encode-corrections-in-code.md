@@ -32,6 +32,8 @@ tags: [principles, ai, coding-style]
 - at-code already keeps comments for "why" only.
 - at-code 1.3.0, Corrections Become Checks: a mistake corrected twice gets a lint rule, type or test, and the old cases are cleaned up.
 
+- at-code 1.3.1: record a correction only if it generalises.
+
 ## Related
 
 - [The codebase is the prompt](codebase-is-the-prompt.md)

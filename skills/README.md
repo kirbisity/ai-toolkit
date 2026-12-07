@@ -4,7 +4,7 @@ Reusable Claude Code skills and workflows.
 
 ## Available Skills
 
-- **[at-code](at-code/SKILL.md)** (v1.3.0)
+- **[at-code](at-code/SKILL.md)** (v1.3.1)
   - Universal coding principles for all languages
   - A mistake corrected twice becomes a lint rule, type or test; deep modules tested at their boundary
   - Naming, comments, documentation, error handling, reusability
@@ -14,7 +14,7 @@ Reusable Claude Code skills and workflows.
   - One-off loop: Isolate → Test first → Change → Verify → Ship
   - No spec, no KB writes; escalates to at-sdlc when a decision appears
 
-- **[at-sdlc](at-sdlc/SKILL.md)** (v1.2.0) — the SDLC entry point
+- **[at-sdlc](at-sdlc/SKILL.md)** (v1.3.0) — the SDLC entry point
   - Input: the project's `intent.md` plus your prompts
   - Align → Spec → Isolate → Plan → Implement → Review → Verify → Ship → Close out
   - Phases routed to `superpowers` by default (see [docs/superpowers.md](../docs/superpowers.md)),
@@ -26,7 +26,7 @@ Reusable Claude Code skills and workflows.
   - For long sessions, repeated corrections, big reads and handoffs
   - Subagents for big reads; past ~40% or after repeated corrections, a handoff file and a fresh session
 
-- **[at-unattended-run](at-unattended-run/SKILL.md)** (v1.0.0)
+- **[at-unattended-run](at-unattended-run/SKILL.md)** (v1.1.0)
   - For overnight, background, cloud or many-session work
   - Sort risks by whether they can be undone; deny rules, sandbox or cloud; hooks that exit 2; CI; merges gated on risk
 

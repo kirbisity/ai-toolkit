@@ -45,8 +45,9 @@ used or goes wrong.**
 
 - at-unattended-run 1.0.0: merges gated on risk, with deny rules and a
   sandbox as the fixed floor.
-- Not yet carried as a loop (widening and shrinking scope over time) by any
-  skill.
+- at-unattended-run 1.1.0, Widen autonomy on evidence: a new kind of task
+  starts in the strictest merge row and moves only on a record; unused
+  access is dropped; a stop-everything plan exists before long runs.
 
 ## Related
 

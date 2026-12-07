@@ -60,11 +60,11 @@ want one phase in isolation.
 
 ### Skills (16)
 - **at-port-parity** (v1.0.0) — Ports a codebase to another engine or language with a team: an Opus team lead slices and merges, Sonnet developers port in parallel worktrees, Haiku juniors run the checks, a Fable strategist guards the project's principles; parity measured at unit, behaviour (oracle) and experience level
-- **at-code** (v1.3.0) — Universal coding principles for all languages; repeated corrections become checks, deep modules
+- **at-code** (v1.3.1) — Universal coding principles for all languages; repeated corrections become checks, deep modules
 - **at-build** (v3.1.0) — One-off loop for tasks that leave no decision to remember
-- **at-sdlc** (v1.2.0) — The SDLC entry point: intent-driven spec, research first in existing code, vertical AFK/HITL slices, routed phases (superpowers by default), fresh-agent review scaled to risk, docs close-out
+- **at-sdlc** (v1.3.0) — The SDLC entry point: intent-driven spec, research first in existing code, vertical AFK/HITL slices, routed phases (superpowers by default), fresh-agent review scaled to a three-axis risk rating, readable PRs, docs close-out
 - **at-context-budget** (v1.0.0) — Keeps sessions in the range where the model works best: subagents for big reads, a handoff file and a fresh session instead of another correction
-- **at-unattended-run** (v1.0.0) — Sets up overnight, background or many-session work so the system enforces safety: deny rules, sandbox or cloud, hooks that exit 2, CI, merges gated on risk
+- **at-unattended-run** (v1.1.0) — Sets up overnight, background or many-session work so the system enforces safety: deny rules, sandbox or cloud, hooks that exit 2, CI, merges gated on risk, autonomy widened only on evidence
 - **at-search** (v1.0.0) — Read-only KB lookup that escalates from the index to full text
 - **at-sleep** (v0.1.1, draft) — Fact-checks and distills working memory into knowledge, then condenses knowledge
 - **at-paperwork** (v1.0.0) — Non-coding: carries deadline-bound real-world tasks (applications, filings, signatures, mailings) through people, institutions and documents to verified completion

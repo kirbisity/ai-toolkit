@@ -33,6 +33,7 @@ tags: [principles, ai, process]
 
 - at-sdlc already reviews with fresh agents, not forks.
 - at-sdlc 1.2.0, Review: a spec pass and a standards pass (the standards given in the brief), and the user's review scaled to risk. `mattpocock-skills:code-review` works the same way.
+- at-sdlc 1.3.0: the reviewer rates risk on damage, reach and complexity (unknown counts as high), and the PR carries a grouped walkthrough and visual evidence.
 
 ## Related
 
