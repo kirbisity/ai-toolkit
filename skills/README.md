@@ -4,6 +4,11 @@ Reusable Claude Code skills and workflows.
 
 ## Available Skills
 
+- **[at-principle-modularize](at-principle-modularize/SKILL.md)** (v1.0.0) — **generic, any system**
+  - Generic core, specific data: content behind one seam, so a new level or route is a file
+  - Layers point one way; UI, harness, tests and services are swappable adapters over a small, deep API
+  - Boundaries enforced in code (module rules, architecture tests), not docs
+
 - **[at-code](at-code/SKILL.md)** (v1.3.0)
   - Universal coding principles for all languages
   - A mistake corrected twice becomes a lint rule, type or test; deep modules tested at their boundary

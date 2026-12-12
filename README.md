@@ -33,6 +33,7 @@ Confirm with `/plugin list`; both `superpowers` and `ai-toolkit` must appear.
 /at-yt-transcript # YouTube links -> transcript, summary, speaker authority, filed by topic
 /at-blender-head  # realistic head in Blender: sculpt from a sphere or FaceBuilder from photos
 /at-unity-graphics # realistic Unity scenes: modeling, PBR, baked/mixed light, probes, terrain, post
+/at-principle-modularize # generic: generic core and data, one-way layers, adapters at the edges, small APIs
 /at-port-parity   # port a codebase with a team of agents, held to the source's tests and a behaviour oracle
 /at-honest-talk  # generic: independent, calibrated judgment on your ideas and decisions
 /at-anti-defensive-bias  # generic: on correction, evidence over continuity; no rationalizing
@@ -58,8 +59,9 @@ want one phase in isolation.
 
 ## What's Included
 
-### Skills (16)
+### Skills (19)
 - **at-port-parity** (v1.0.0) — Ports a codebase to another engine or language with a team: an Opus team lead slices and merges, Sonnet developers port in parallel worktrees, Haiku juniors run the checks, a Fable strategist guards the project's principles; parity measured at unit, behaviour (oracle) and experience level
+- **at-principle-modularize** (v1.0.0) — Generic, any system (game engine, web service, app): a generic core with content as data behind one seam, layers that point one way, UI, harness and services as swappable adapters, small deep APIs, boundaries enforced in code
 - **at-code** (v1.3.0) — Universal coding principles for all languages; repeated corrections become checks, deep modules
 - **at-build** (v3.1.0) — One-off loop for tasks that leave no decision to remember
 - **at-sdlc** (v1.2.0) — The SDLC entry point: intent-driven spec, research first in existing code, vertical AFK/HITL slices, routed phases (superpowers by default), fresh-agent review scaled to risk, docs close-out
